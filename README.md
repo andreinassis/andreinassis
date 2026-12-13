@@ -1,10 +1,8 @@
-# Oi, eu sou o Andrei
+# Andrei Nogueira
 
-Por muito tempo eu liderava mostrando como se faz: pegava a tarefa e resolvia. Este ano aprendi a fazer outra coisa, que é orientar o que precisa ser feito e deixar o time (e cada vez mais os agentes de IA) fazerem.
+Sou **Gerente de Tecnologia e Arquitetura de Soluções no Grupo OM**. Transformo necessidades do negócio em soluções seguras e escaláveis e uso IA para ajudar especialistas a pensar melhor. Acredito que os fundamentos continuam essenciais.
 
-Sou **Gerente de Tecnologia e Arquitetura de Soluções no Grupo OM**. O que mais me interessa é usar IA e automação para que especialistas pensem melhor, não para pensarem menos.
-
-Tem uma frase que eu repito bastante: **seja mais como um cientista.** Duvide, teste, olhe a evidência. Fundamentos continuam valendo, com ou sem IA.
+Acredito que os fundamentos são essenciais para lidar com os desafios da atualidade. Pensamento crítico, capacidade analítica e visão são habilidades que considero muito importantes.
 
 ### Stack
 
@@ -32,8 +30,7 @@ TOGAF · Ágil · BPMN · ITIL · LGPD
 
 ### Como trabalho
 
-- Especificação curta antes do código
+- Parto da necessidade do negócio e especifico antes do código
 - Testes e CI verdes antes de qualquer merge
-- Seja mais como um cientista: hipótese, teste, evidência
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/andreiassis)
